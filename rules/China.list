@@ -5,6 +5,9 @@ DOMAIN-SUFFIX,mcdn.mobaiemby.site
 DOMAIN-SUFFIX,mygcdn2.mobaiemby.site
 DOMAIN-SUFFIX,mygcns.mobaiemby.site
 
+#iCloud Mails
+DOMAIN-SUFFIX,imap.mail.me.com
+
 
 # (Video)
 # NAME: DouYin
