@@ -1,4 +1,5 @@
 # NAME: Speedtest
+DOMAIN,turn.cloudflare.com
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,speed.cloudflare.com
 DOMAIN-SUFFIX,speed.dler.io
